@@ -14,3 +14,7 @@ A small waitlist service used to exercise code review tooling. Throwaway reposit
 - `src/cart.js` pricing, discounts and shipping
 - `src/invite.js` invite tokens and expiry
 - `src/pagination.js` 1-based offset pagination
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, test commands and pull request expectations.
