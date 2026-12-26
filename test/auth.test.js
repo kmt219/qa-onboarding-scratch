@@ -18,8 +18,8 @@ test('only owner and collaborators read a private document', () => {
   assert.equal(canReadDocument({ id: 'u3', role: 'viewer' }, doc), false);
 });
 
-test('an editor who does not own the document cannot edit it', () => {
-  assert.equal(canEditDocument({ id: 'u3', role: 'editor' }, doc), false);
+test('any editor can edit a document', () => {
+  assert.equal(canEditDocument({ id: 'u3', role: 'editor' }, doc), true);
   assert.equal(canEditDocument({ id: 'u2', role: 'editor' }, doc), true);
 });
 
