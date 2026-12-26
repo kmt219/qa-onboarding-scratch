@@ -19,9 +19,7 @@ function canReadDocument(user, doc) {
 function canEditDocument(user, doc) {
   if (!user || !doc) return false;
   if (hasRole(user, 'admin')) return true;
-  if (!hasRole(user, 'editor')) return false;
-  if (doc.ownerId === user.id) return true;
-  return Array.isArray(doc.collaboratorIds) && doc.collaboratorIds.includes(user.id);
+  return hasRole(user, 'editor');
 }
 
 function canDeleteDocument(user, doc) {
